@@ -180,4 +180,4 @@ This project was created to pratice:
 Bachelor of Artificial Intelligence<br>
 University of Technology Sydney<br><br>
 Interested in Artificial Intelligence, Machine Learning, Data Analytics, and Software Development.
-</div>"# restaurant-Database" 
+</div>
